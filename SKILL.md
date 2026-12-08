@@ -60,7 +60,7 @@ node resize_cover.js <原图> story          # 750×1250
 node resize_cover.js <原图> all <输出目录>  # 一次全套
 ```
 
-脚本自动居中裁剪、逐级降质压到上限、挂件强制透明安全区。首次使用在 `scripts/` 下 `npm install`（直连 GitHub 会超时，用镜像：`npm_config_sharp_binary_host=https://npmmirror.com/mirrors/sharp`、`npm_config_sharp_libvips_binary_host=https://npmmirror.com/mirrors/sharp-libvips`、`--registry=https://registry.npmmirror.com`）。
+脚本自动居中裁剪、逐级降质压到上限、挂件强制透明安全区。首次使用在 `scripts/` 下 `npm install`；若二进制拉取超时，配置 npm 镜像源后重试。
 
 `scripts/` 分工：`resize_cover.js` 裁尺寸压体积；`compose_pendant.js` 挂件分带重排；`remove_bg_enhanced.js` 去背景；`generate_image.js` 仅备选（依赖上游接口）。
 
