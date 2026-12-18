@@ -1,3 +1,9 @@
+---
+tags:
+  - 类型/技能说明
+  - 状态/定稿
+---
+
 # 风格引擎库（创意层）
 
 > 来源：huzhicheng/moonkite-skills → moonkite-wechat-hongbao（无 LICENSE，仅本地自用）。
